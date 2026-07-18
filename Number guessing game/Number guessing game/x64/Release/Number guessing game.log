@@ -1,0 +1,8 @@
+﻿  Number guessing game.cpp
+C:\Users\PCMAX\source\repos\Number guessing game\Number guessing game\Number guessing game.cpp(36,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Generating code
+  1 of 14 functions ( 7.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Number guessing game.vcxproj -> C:\Users\PCMAX\source\repos\Number guessing game\x64\Release\Number guessing game.exe
